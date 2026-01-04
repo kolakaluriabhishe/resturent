@@ -1,0 +1,90 @@
+Design and generate a production-ready, single-restaurant SaaS web application for online food ordering, intended for real-world use and future scalability.
+
+The application must solve the problem of local restaurants relying on manual orders or third-party platforms by providing an independent, customizable digital ordering system with a smooth customer experience and full control for the restaurant owner.
+
+Application type:
+This is a real-time SaaS web application with responsive web and mobile-first behavior.
+
+User roles and authentication:
+Use Supabase Authentication and database.
+Implement role-based access using a single database column named “role” (Boolean).
+role = true → Admin (Restaurant Owner)
+role = false → User (Customer)
+Roles are strictly separated. Based on the role, the correct dashboard must load automatically after login.
+
+Admin (Restaurant Owner) features:
+Admin dashboard for managing the restaurant.
+Menu management with full CRUD operations.
+Category-based menu structure.
+Food item image uploads.
+Real-time order management with status flow: Pending → Preparing → Completed.
+View and manage all customer orders.
+View customer ratings and reviews.
+Restaurant settings including basic details and availability.
+Order history and basic analytics.
+
+User (Customer) features:
+User authentication (sign up / login).
+Browse menu by categories.
+View food item details.
+Add items to cart.
+Place online orders.
+Dummy payment flow using UPI (non-functional placeholder).
+Real-time order status tracking.
+Order history.
+Submit ratings and reviews.
+User profile management.
+
+Pages and structure:
+Landing page.
+Authentication pages (login and registration).
+Admin dashboard.
+User dashboard.
+Menu listing page.
+Food item detail page.
+Cart page.
+Order tracking page.
+Order history page.
+Ratings and reviews page.
+Profile page.
+Admin settings page.
+Create all required pages even if not explicitly mentioned.
+
+Database and backend:
+Use Supabase for realtime database, authentication, storage, functions, triggers, and policies.
+Design proper tables for users, roles, menu items, categories, orders, order items, and reviews.
+Enable real-time updates for order status changes.
+Use storage buckets for food images.
+Apply row-level security policies correctly.
+
+UI and UX design rules:
+Use a modern, clean, neat, and aesthetic design.
+Primary color must be one of: orange, blue, or red.
+Use IconSax icons only.
+Use Open Sans as the preferred font or Poppins as an alternative.
+Use rounded corners selectively with 10–20px border radius.
+Apply strong visual hierarchy, user-centered design, and design thinking principles.
+Ensure high usability, smooth interactions, and durable user flows.
+
+Layout and responsiveness:
+Fully responsive layout for desktop and mobile.
+Use lazy loading for performance.
+Clean and reusable layout architecture.
+
+Mobile experience:
+The application should behave like a mobile app.
+Top app bar with menu icon on the left, application logo in the center, and notifications or actions on the right.
+Bottom navigation bar with 4 to 5 tabs maximum, including Home, Orders, Cart, and Profile.
+All remaining features must be accessible through a side menu.
+
+Code and application quality:
+Structure the application as a scalable SaaS product.
+Use reusable, readable, and maintainable components.
+Ensure stability and durability with no broken flows.
+Design the system so it can be extended in the future.
+
+Before generation:
+Fully understand the problem statement.
+Plan the complete application structure.
+Ensure all user flows are logically connected.
+Generate the complete end-to-end SaaS application accordingly.
